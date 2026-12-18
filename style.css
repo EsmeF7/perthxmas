@@ -1,0 +1,42 @@
+body {
+	background: url("winterbg.jpg");
+	font-family:Ariel;
+	text-align:left;
+}
+ h1{
+	background-color:crimson;
+}
+h1  {
+	color: White;
+}
+
+h3 {
+    background-color:crimson;
+	color:white;
+}
+h2{
+	color:crimson;
+}
+a {
+color:crimson;
+font-size:18px;
+}
+ a:hover {
+	 color:white;
+	
+}
+
+.top{
+	background-color:crimson;
+}
+.botton{background-color:lightcyan;
+}
+h1,h3,h2,p,ol,ul,a  {
+  font-family: "Mountains of Christmas", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+	 
+	
